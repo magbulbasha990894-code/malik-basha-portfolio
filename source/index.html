@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shaik Malik Basha</title>
+<meta name="description" content="Shaik Malik Basha labels data, builds software and trades grain. Five years of self-employed data annotation alongside grain trading, and ten software projects.">
+<meta name="theme-color" content="#090e20">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@87.5,400;87.5,500;87.5,600&display=swap">
+<link rel="stylesheet" href="style.css">
+<noscript><style>.still{display:block}</style></noscript>
+</head>
+<body>
+<a class="skip" href="#annotation">Skip to the work</a>
+<div class="ground" aria-hidden="true"></div>
+<canvas id="view" aria-hidden="true"></canvas>
+<header><a class="name" href="#home">Shaik Malik Basha</a><nav aria-label="Main"><a href="#annotation">Annotation</a><a href="#software">Projects</a><a href="#trading">Trading</a><a href="#contact">Contact</a></nav></header>
+
+<main id="site">
+<section id="home" class="scene home" aria-label="Introduction"><div class="pin">
+  <div class="step s1"><picture class="still"><source media="(max-aspect-ratio:6/5)" srcset="stills/opening-tall.webp"><img src="stills/opening-wide.webp" width="1440" height="900" loading="lazy" alt="A round pearl and navy instrument. Its dial names data annotation, software projects and grain trading."></picture><div class="words">
+    <h1><span>I label data, </span><span>build software </span><span>and trade grain</span></h1>
+    <p>Five years of self-employed data annotation and grain trading, and ten software projects.</p>
+    <a class="btn" href="mailto:malikayesha7093@gmail.com">Email me</a></div></div>
+  <div class="step s2"><picture class="still"><source media="(max-aspect-ratio:6/5)" srcset="stills/layers-tall.webp"><img src="stills/layers-wide.webp" width="1440" height="900" loading="lazy" alt="The same instrument, opened into four layers."></picture><div class="words">
+    <h2><span>Three kinds of work, </span><span>all checked</span></h2>
+    <ul class="tags"><li><b>Review</b><span>Scoring against a rubric, quality checks</span></li><li><b>Data annotation</b><span>Labels, classes and AI answer ratings</span></li><li><b>Software projects</b><span>Ten on GitHub, mostly Python</span></li><li><b>Grain trading</b><span>Shipments, invoices and sales records</span></li></ul></div>
+    <svg class="lines" aria-hidden="true"><path d="M0 0h36"/><path d="M0 0h36"/><path d="M0 0h36"/><path d="M0 0h36"/></svg></div>
+  <div class="step s3"><picture class="still"><source media="(max-aspect-ratio:6/5)" srcset="stills/annotation-tall.webp"><img src="stills/annotation-wide.webp" width="1440" height="900" loading="lazy" alt="A navy plate with twelve label tags. One of them is gold."></picture><div class="words"><h2>Data annotation</h2><p>The gold tag is the one that needs a second look.</p></div></div>
+  <p class="wait" id="wait" role="status" hidden></p><p class="wait" id="fps" hidden></p>
+</div></section>
+
+<section id="annotation" class="sheet" aria-label="Data annotation, in detail"><div class="wrap">
+  <p class="big">I have worked in annotation for five years, self-employed, alongside grain trading. I label text, score answers, and record what’s wrong with each one.</p>
+  <ul class="skills"><li>Text labelling and classification</li><li>Rubric scoring</li><li>Comparing AI answers</li><li>Error analysis</li><li>Language quality checks</li><li>Translation review</li><li>Writing and following guidelines</li><li>Quality review</li></ul>
+  <div class="job" id="job">
+    <div class="ask"><h2>Try a label</h2><p>Four answers. Is each one correct, wrong on the number, or off the question?</p><p class="small">The samples were written for this page.</p></div>
+    <div class="desk">
+      <p class="count" id="job-count">Answer 1 of 4</p>
+      <p class="q" id="job-q">How much do 12 bags of 50 kg weigh?</p>
+      <p class="a" id="job-a">Together they weigh <b>500 kg</b>.</p>
+      <div class="picks" id="picks"><button type="button" data-k="0">Correct</button><button type="button" data-k="1">Wrong number</button><button type="button" data-k="2">Doesn’t answer</button></div>
+      <div class="answer"><p id="job-say" role="status"></p><button type="button" class="btn" id="job-next" hidden>Next answer</button></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="software" class="scene" data-scene="4"><div class="pin"><div class="step"><picture class="still"><source media="(max-aspect-ratio:6/5)" srcset="stills/software-tall.webp"><img src="stills/software-wide.webp" width="1440" height="900" loading="lazy" alt="Meshing gears around a code sign."></picture><div class="words"><h2>Software projects</h2><p>Ten small programs that check data before anyone relies on it.</p></div></div></div></section>
+
+<section id="projects" class="sheet" aria-label="The ten projects"><div class="wrap">
+  <p class="big">The code, the tests and the written limits are all on GitHub.</p>
+  <p class="note">Sample data is fictional, and I built the projects with AI assistance, as the repositories state.</p>
+  <div class="cards">
+      <article><img src="pieces/signal-lab.webp" width="520" height="400" loading="lazy" alt=""><h3><a href="#signal-lab">Public Services Signal Lab</a></h3><p>Finds service queues with unusual delays, and keeps missing reports apart from quiet ones.</p>
+        <dl><div><dt>The data said</dt><dd><b>43% late</b> at the permit desk, sample day</dd></div><div><dt>The check found</dt><dd><b>13% late</b> is normal for that weekday</dd></div></dl>
+        <p class="go"><a href="#signal-lab" aria-label="Public Services Signal Lab, case study">Case study</a><a href="https://github.com/magbulbasha990894-code/public-services-signal-lab" aria-label="Public Services Signal Lab on GitHub">GitHub</a><span>Python</span></p></article>
+      <article><img src="pieces/experiment-audit.webp" width="520" height="400" loading="lazy" alt=""><h3><a href="#experiment-audit">Experiment Audit Workbench</a></h3><p>Shows when missing results could reverse the outcome of a test.</p>
+        <dl><div><dt>The data said</dt><dd><b>57% beats 40%</b> so the reminder seems to work</dd></div><div><dt>The check found</dt><dd><b>66 missing</b> results in the better group</dd></div></dl>
+        <p class="go"><a href="#experiment-audit" aria-label="Experiment Audit Workbench, case study">Case study</a><a href="https://github.com/magbulbasha990894-code/experiment-audit-workbench" aria-label="Experiment Audit Workbench on GitHub">GitHub</a><span>Python</span></p></article>
+      <article><img src="pieces/evidence-lab.webp" width="520" height="400" loading="lazy" alt=""><h3><a href="#evidence-lab">Benchmark Evidence Lab</a></h3><p>Grades answers against a rubric, and blocks a release when a passing check starts to fail.</p>
+        <dl><div><dt>The data said</dt><dd><b>16 up to 18</b> points for the new version</dd></div><div><dt>The check found</dt><dd><b>1 broken</b> tax check that used to pass</dd></div></dl>
+        <p class="go"><a href="#evidence-lab" aria-label="Benchmark Evidence Lab, case study">Case study</a><a href="https://github.com/magbulbasha990894-code/benchmark-evidence-lab" aria-label="Benchmark Evidence Lab on GitHub">GitHub</a><span>Python</span></p></article>
+      <article><img src="pieces/telugu-quality.webp" width="520" height="400" loading="lazy" alt=""><h3><a href="#telugu-quality">Telugu Text Quality</a></h3><p>Finds broken characters, changed numbers and repeats in pairs of translated text.</p>
+        <dl><div><dt>The data said</dt><dd><b>6 pairs</b> ready for a training set</dd></div><div><dt>The check found</dt><dd><b>4 pairs</b> need a second look</dd></div></dl>
+        <p class="go"><a href="#telugu-quality" aria-label="Telugu Text Quality, case study">Case study</a><a href="https://github.com/magbulbasha990894-code/telugu-text-quality" aria-label="Telugu Text Quality on GitHub">GitHub</a><span>Python</span></p></article>
+      <article><img src="pieces/reserve-replay.webp" width="520" height="400" loading="lazy" alt=""><h3><a href="#reserve-replay">Reserve Risk Replay</a></h3><p>Tests insurance reserve estimates against what was known at the time.</p>
+        <dl><div><dt>The data said</dt><dd><b>30% error</b> from what was paid so far</dd></div><div><dt>The check found</dt><dd><b>3% error</b> once earlier years are used</dd></div></dl>
+        <p class="go"><a href="#reserve-replay" aria-label="Reserve Risk Replay, case study">Case study</a><a href="https://github.com/magbulbasha990894-code/reserve-risk-replay" aria-label="Reserve Risk Replay on GitHub">GitHub</a><span>Python</span></p></article>
+      <article><img src="pieces/grid-planner.webp" width="520" height="400" loading="lazy" alt=""><h3><a href="#grid-planner">Grid Shift Planner</a></h3><p>Plans a battery hour by hour, and compares cost and carbon with having none.</p>
+        <dl><div><dt>The data said</dt><dd><b>$3.21 saved</b> by the cheapest plan</dd></div><div><dt>The check found</dt><dd><b>3.3 kg more</b> carbon than with no battery</dd></div></dl>
+        <p class="go"><a href="#grid-planner" aria-label="Grid Shift Planner, case study">Case study</a><a href="https://github.com/magbulbasha990894-code/grid-shift-planner" aria-label="Grid Shift Planner on GitHub">GitHub</a><span>Python</span></p></article>
+  </div>
+  <h2 class="mid">Four more</h2>
+  <div class="cards four">
+      <article><img src="pieces/dataset-leakage-auditor.webp" width="520" height="400" loading="lazy" alt=""><h3>Dataset Leakage Auditor</h3><p>Flags features from the future, overlap between training and test data, and sources with no record.</p><p class="go"><a href="https://github.com/magbulbasha990894-code/dataset-leakage-auditor" aria-label="Dataset Leakage Auditor on GitHub">GitHub</a><span>Python, SQLite</span></p></article>
+      <article><img src="pieces/offline-job-queue.webp" width="520" height="400" loading="lazy" alt=""><h3>Offline Job Queue</h3><p>Recovers the jobs of a worker that disappears, retries with growing delays, and rejects its late results.</p><p class="go"><a href="https://github.com/magbulbasha990894-code/offline-job-queue" aria-label="Offline Job Queue on GitHub">GitHub</a><span>Python, SQLite</span></p></article>
+      <article><img src="pieces/fifo-crossing-verification.webp" width="520" height="400" loading="lazy" alt=""><h3>FIFO Crossing Verification</h3><p>Passes data safely between two hardware clocks, with 300 transfers a test at two buffer depths.</p><p class="go"><a href="https://github.com/magbulbasha990894-code/fifo-crossing-verification" aria-label="FIFO Crossing Verification on GitHub">GitHub</a><span>Verilog</span></p></article>
+      <article><img src="pieces/accessible-campus-planner.webp" width="520" height="400" loading="lazy" alt=""><h3>Accessible Campus Planner</h3><p>Finds the best course timetable that fits credits, availability and travel time.</p><p class="go"><a href="https://github.com/magbulbasha990894-code/accessible-campus-planner" aria-label="Accessible Campus Planner on GitHub">GitHub</a><span>JavaScript</span></p></article>
+  </div>
+  <div class="chip">
+    <div><h2>Checking hardware, too</h2>
+    <p>I have been a technical contributor at Hashlist DOP since November 2026. I designed a Verilog task about a gate-drive interlock, the circuit that keeps two switches from being on at the same time.</p></div>
+    <figure><svg viewBox="0 0 1200 216" role="img" aria-label="Two on and off signals. A gap separates every change, so they are never on together."><g class="gap"><rect x="300" y="0" width="30" height="216"/><rect x="450" y="0" width="30" height="216"/><rect x="630" y="0" width="30" height="216"/><rect x="780" y="0" width="30" height="216"/><rect x="960" y="0" width="30" height="216"/><rect x="1110" y="0" width="30" height="216"/></g><g class="wave"><path d="M90 90H150V26H300V90H480V26H630V90H810V26H960V90H1140V26H1200"/><path d="M90 194H330V130H450V194H660V130H780V194H990V130H1110V194H1200"/></g><g class="name"><text x="24" y="72">A</text><text x="24" y="176">B</text></g></svg><figcaption>Switches A and B take turns. In the gold gaps, both are off.</figcaption></figure>
+    <ul><li>I checked the design with Icarus Verilog and Verilator on Debian.</li><li>I turned the requirements into testbench scenarios, each with its expected behavior written down.</li><li>I documented the setup and the verification steps so that others can repeat them.</li></ul>
+  </div>
+  <dl class="tools">
+    <div><dt>Languages for code</dt><dd>Python, SQL, C++, TypeScript, Verilog</dd></div>
+    <div><dt>Data and tools</dt><dd>PostgreSQL, SQLite, MySQL, Supabase, pytest, Git, Docker, Linux, GitHub Actions</dd></div>
+    <div><dt>AI evaluation</dt><dd>Benchmark design, reference solutions, rubric development, regression testing, error analysis</dd></div>
+    <div><dt>Certificates</dt><dd>HackerRank Problem Solving in C++ (Intermediate), Infosys Springboard Introduction to Python</dd></div>
+  </dl>
+</div></section>
+
+<section id="trading" class="scene" data-scene="6"><div class="pin"><div class="step"><picture class="still"><source media="(max-aspect-ratio:6/5)" srcset="stills/trading-tall.webp"><img src="stills/trading-wide.webp" width="1440" height="900" loading="lazy" alt="A round index of invoice cards with a rupee coin at its center."></picture><div class="words"><h2>Grain trading</h2><p>Every shipment billed, invoiced and recorded.</p></div></div></div></section>
+
+<section id="sales" class="sheet" aria-label="Grain trading, in detail"><div class="wrap">
+  <p class="big">For the same five years, alongside the annotation work, I have traded grain and kept its sales records.</p>
+  <ol class="stops">
+      <li><img src="pieces/sold.webp" width="520" height="400" loading="lazy" alt=""><h3>Sold</h3><p>I sold maize and wheat directly to companies.</p></li>
+      <li><img src="pieces/billed.webp" width="520" height="400" loading="lazy" alt=""><h3>Billed</h3><p>I handled the billing for each shipment.</p></li>
+      <li><img src="pieces/invoiced.webp" width="520" height="400" loading="lazy" alt=""><h3>Invoiced</h3><p>I issued the sales invoices in TallyPrime.</p></li>
+      <li><img src="pieces/recorded.webp" width="520" height="400" loading="lazy" alt=""><h3>Recorded</h3><p>I tracked sold quantities and billed amounts by customer and commodity.</p></li>
+  </ol>
+  <div class="known" id="languages"><h2>Languages known</h2><p>Telugu, Hindi, English, Tamil, Kannada. I also speak Urdu.</p></div>
+</div></section>
+
+<section id="contact" class="scene end" data-scene="8"><div class="pin"><div class="step"><picture class="still"><source media="(max-aspect-ratio:6/5)" srcset="stills/finale-tall.webp"><img src="stills/finale-wide.webp" width="1440" height="900" loading="lazy" alt="The instrument, closed again."></picture><div class="words">
+    <h2><span>Send me work </span><span>that needs checking</span></h2>
+    <p class="mail"><a id="email" href="mailto:malikayesha7093@gmail.com">malikayesha7093@gmail.com</a></p>
+    <p class="btns"><a class="btn" href="mailto:malikayesha7093@gmail.com">Email me</a><button type="button" class="link" id="copy-email">Copy the address</button><a class="link" href="https://github.com/magbulbasha990894-code">GitHub</a></p>
+    <p id="copy-note" role="status"></p></div>
+    <p class="foot"><span>Shaik Malik Basha, Nandyal, Andhra Pradesh, India</span><span>3D drawn in the browser with Three.js and GSAP</span></p></div></div></section>
+</main>
+
+<main id="cases" hidden>
+<section hidden id="signal-lab" data-title="Public Services Signal Lab">
+  <div class="head"><div class="wrap"><div><h1 tabindex="-1">Which service queue needs attention today?</h1><p class="lead">Public Services Signal Lab compares each queue’s late rate with its own normal for that weekday. It also says when there isn’t enough evidence to judge.</p><div class="btns"><a class="btn" href="https://github.com/magbulbasha990894-code/public-services-signal-lab">Code on GitHub</a></div></div><img src="pieces/signal-lab.webp" width="520" height="400" loading="lazy" alt=""></div></div>
+  <div class="band"><div class="wrap">
+    <h2>One queue is flagged, and two can’t be judged</h2>
+    <figure class="chart">
+      <div class="row"><b>Permit intake</b><div class="bar"><i class="hot" style="width:86.4%"></i><u style="left:25.8%"></u></div><span><span class="bad">Review.</span> 43% late, 86 of 199</span></div>
+      <div class="row"><b>Street repairs</b><div class="bar"><i style="width:30.3%"></i><u style="left:29.8%"></u></div><span>Keep monitoring. 15% late, 18 of 119</span></div>
+      <div class="row"><b>Library support</b><div class="bar"><i class="dim" style="width:92.3%"></i><u style="left:31.5%"></u></div><span>Too few requests. 12 of 26 late</span></div>
+      <div class="row"><b>Records desk</b><div class="bar"><u style="left:18.1%"></u></div><span>No report received, which isn’t the same as no delays</span></div>
+      <figcaption>Share of requests that ran late on the sample day, 5 March 2025. Bars run from 0 to 50%. The vertical line marks each queue’s usual rate for that weekday. Sample data is fictional.</figcaption>
+    </figure>
+    <div class="cols">
+      <div><h2>How it decides</h2><ul class="plain"><li>It uses only earlier dates from a 56-day window, and compares the same weekday.</li><li>It needs at least five comparison days and 50 requests before it judges a queue.</li><li>It flags a queue only when the cautious estimate of today’s rate is well above normal.</li></ul></div>
+      <div><h2>What it can’t tell you</h2><ul class="plain"><li>It shows where to look, not what caused the delay.</li><li>Holidays, or a change in the kind of requests, can also move the rate.</li></ul></div>
+    </div>
+    <div class="foot-links"><a href="#projects">All projects</a><a href="#experiment-audit">Next: Experiment Audit Workbench</a></div>
+  </div></div>
+</section>
+<section hidden id="experiment-audit" data-title="Experiment Audit Workbench">
+  <div class="head"><div class="wrap"><div><h1 tabindex="-1">Did the reminder really work?</h1><p class="lead">Experiment Audit Workbench checks a two-group test for missing results before anyone acts on the headline number.</p><div class="btns"><a class="btn" href="https://github.com/magbulbasha990894-code/experiment-audit-workbench">Code on GitHub</a></div></div><img src="pieces/experiment-audit.webp" width="520" height="400" loading="lazy" alt=""></div></div>
+  <div class="band"><div class="wrap">
+    <h2>The reminder group looks better, but 66 of its results are missing</h2>
+    <figure class="chart">
+      <div class="row"><b>Reminder group</b><div class="bar"><i style="width:57.1%"></i></div><span>57% completed, 88 of 154 with a result. <span class="bad">66 missing</span></span></div>
+      <div class="row"><b>Control group</b><div class="bar"><i class="dim" style="width:40.5%"></i></div><span>40% completed, 87 of 215 with a result. 5 missing</span></div>
+      <figcaption>Each group had 220 people assigned to it. Bars run from 0 to 100% of the people with a recorded result.</figcaption>
+    </figure>
+    <figure class="chart">
+      <h3>What the true effect could be once missing people are counted</h3>
+      <div class="row"><b>Possible effect</b><div class="bar"><i class="hot" style="left:16.36%;width:64.55%"></i><u class="zero" style="left:20%"></u></div><span>From 1.8 points worse to 30.5 points better</span></div>
+      <figcaption>The scale runs from −10 to +40 points, and the vertical line is no effect. Because the range crosses it, the audit’s answer is “hold”. The data is fictional.</figcaption>
+    </figure>
+    <div class="cols">
+      <div><h2>What it checks</h2><ul class="plain"><li>Whether people were split between the groups as planned.</li><li>Whether one group is missing far more results than the other.</li><li>The best and worst case if every missing result went one way.</li></ul></div>
+      <div><h2>What it can’t tell you</h2><ul class="plain"><li>It can’t prove that the groups were assigned at random.</li><li>The range shows what is logically possible. It isn’t a confidence interval.</li></ul></div>
+    </div>
+    <div class="foot-links"><a href="#projects">All projects</a><a href="#evidence-lab">Next: Benchmark Evidence Lab</a></div>
+  </div></div>
+</section>
+<section hidden id="evidence-lab" data-title="Benchmark Evidence Lab">
+  <div class="head"><div class="wrap"><div><h1 tabindex="-1">The score went up. Why was the release blocked?</h1><p class="lead">Benchmark Evidence Lab grades answers against a weighted rubric, and stops a release when something that used to pass now fails.</p><div class="btns"><a class="btn" href="https://github.com/magbulbasha990894-code/benchmark-evidence-lab">Code on GitHub</a></div></div><img src="pieces/evidence-lab.webp" width="520" height="400" loading="lazy" alt=""></div></div>
+  <div class="band"><div class="wrap">
+    <h2>A better total was hiding a new tax error</h2>
+    <figure class="chart">
+      <table class="mark">
+        <thead><tr><th>Check on a sample invoice task</th><th>Points</th><th>Before</th><th>After</th></tr></thead>
+        <tbody>
+          <tr><th>Approved invoice count</th><td>2</td><td>2</td><td>2</td></tr>
+          <tr><th>Total, routine case</th><td>4</td><td>4</td><td>4</td></tr>
+          <tr class="up"><th>Duplicate invoices removed</th><td>4</td><td>0</td><td>4</td></tr>
+          <tr><th>Total, duplicate case</th><td>3</td><td>3</td><td>3</td></tr>
+          <tr class="down"><th>Tax adjustment</th><td>2</td><td>2</td><td>0</td></tr>
+          <tr><th>Billing period</th><td>5</td><td>5</td><td>5</td></tr>
+        </tbody>
+        <tfoot><tr><th>Score</th><td>20</td><td>16</td><td>18</td></tr></tfoot>
+      </table>
+      <figcaption>The new version fixed the duplicates but gave the tax adjustment the wrong sign, so the gate blocked it. The sample answers are fictional and don’t come from real models.</figcaption>
+    </figure>
+    <div class="cols">
+      <div><h2>How it works</h2><ul class="plain"><li>Every check has its own weight, and results are reported for each case.</li><li>The gate can require a minimum score and no newly failing checks.</li><li>Input files are fingerprinted, so a report can be reproduced later.</li></ul></div>
+      <div><h2>Its limits</h2><ul class="plain"><li>It grades saved answers only. It doesn’t call a model or run submitted code.</li><li>Six checks show the method. They don’t measure any real system.</li></ul></div>
+    </div>
+    <div class="foot-links"><a href="#projects">All projects</a><a href="#telugu-quality">Next: Telugu Text Quality</a></div>
+  </div></div>
+</section>
+<section hidden id="telugu-quality" data-title="Telugu Text Quality">
+  <div class="head"><div class="wrap"><div><h1 tabindex="-1">Can you trust these Telugu and English pairs?</h1><p class="lead">Telugu Text Quality checks translated sentence pairs before they are used to train or test a model, and lists the lines that a person should review.</p><div class="btns"><a class="btn" href="https://github.com/magbulbasha990894-code/telugu-text-quality">Code on GitHub</a></div></div><img src="pieces/telugu-quality.webp" width="520" height="400" loading="lazy" alt=""></div></div>
+  <div class="band"><div class="wrap">
+    <h2>Four of the six sample pairs need a second look</h2>
+    <figure class="chart pairs">
+      <div class="pair"><p lang="te">ఈ రోజు సమావేశం ౧౨ గంటలకు.</p><p>The meeting is at 12 today.</p><p><span class="ok">Clean.</span> Telugu and ordinary digits are read as the same number.</p></div>
+      <div class="pair"><p lang="te">పాఠశాల రేపు తెరుస్తారు.</p><p>The school opens tomorrow.</p><p><span class="ok">Clean.</span> This pair is in the training set.</p></div>
+      <div class="pair"><p lang="te">పాఠశాల రేపు తెరుస్తారు.</p><p>THE SCHOOL OPENS TOMORROW.</p><p><span class="bad">Error.</span> The validation set repeats the training pair above, apart from spacing and capitals.</p></div>
+      <div class="pair"><p lang="te">టికెట్ ధర ౨౫ రూపాయలు.</p><p>The ticket costs 35 rupees.</p><p><span class="bad">Warning.</span> The price is 25 in Telugu and 35 in English.</p></div>
+      <div class="pair"><p>This text is in English.</p><p>This text is in English.</p><p><span class="bad">Two warnings.</span> The Telugu side isn’t Telugu, and both sides are identical.</p></div>
+      <div class="pair"><p class="lang">No Telugu text</p><p>There is no translation here.</p><p><span class="bad">Error.</span> The translation is missing.</p></div>
+      <figcaption>The project’s own sample file: 2 errors and 3 warnings. The sentences were written for the demonstration.</figcaption>
+    </figure>
+    <div class="cols">
+      <div><h2>How it protects the data</h2><ul class="plain"><li>Reports give line numbers and counts, and never copy the sentences.</li><li>Repeats are matched after spacing, capitals and character forms are made the same.</li><li>In strict mode, any error stops the process.</li></ul></div>
+      <div><h2>What still needs a person</h2><ul class="plain"><li>A clean report doesn’t mean that the translation is good.</li><li>Mixed Telugu and English, or numbers written as words, need a human check.</li><li>It finds exact repeats, not sentences that are only similar.</li></ul></div>
+    </div>
+    <div class="foot-links"><a href="#projects">All projects</a><a href="#grid-planner">Next: Grid Shift Planner</a></div>
+  </div></div>
+</section>
+<section hidden id="grid-planner" data-title="Grid Shift Planner">
+  <div class="head"><div class="wrap"><div><h1 tabindex="-1">What does the cheapest battery plan cost in carbon?</h1><p class="lead">Grid Shift Planner schedules a small site’s battery hour by hour, then compares the result with having no battery at all.</p><div class="btns"><a class="btn" href="https://github.com/magbulbasha990894-code/grid-shift-planner">Code on GitHub</a></div></div><img src="pieces/grid-planner.webp" width="520" height="400" loading="lazy" alt=""></div></div>
+  <div class="band"><div class="wrap">
+    <h2>The cheapest plan saves money and raises emissions</h2>
+    <figure class="chart">
+      <table>
+        <thead><tr><th>Plan for one day</th><th>Total cost</th><th>Peak import</th><th>Carbon</th></tr></thead>
+        <tbody>
+          <tr><th>No battery</th><td>$50.06</td><td>13 kW</td><td>53.015 kg</td></tr>
+          <tr><th>Lowest cost</th><td>$46.85<br><span class="ok">saves $3.21</span></td><td>10 kW</td><td>56.360 kg<br><span class="bad">adds 3.345 kg</span></td></tr>
+          <tr><th>Carbon capped at 54 kg</th><td>$47.87<br><span class="ok">saves $2.19</span></td><td>11 kW</td><td>53.990 kg<br><span class="bad">adds 0.975 kg</span></td></tr>
+        </tbody>
+      </table>
+      <figcaption>Savings and added carbon are measured against having no battery. The 24-hour profile is fictional.</figcaption>
+    </figure>
+    <div class="cols">
+      <div><h2>The decision it supports</h2><p>Capping carbon at 54 kg keeps $2.19 of the $3.21 saving. Even so, the capped plan emits slightly more than having no battery, so the cap has to be set against the comparison that the operator cares about.</p></div>
+      <div><h2>How it works, and its limits</h2><ul class="plain"><li>Dynamic programming finds the exact best schedule under the import, battery and carbon limits.</li><li>A test checks a small case against every possible schedule.</li><li>It leaves out forecast errors, battery wear over time and real billing rules.</li></ul></div>
+    </div>
+    <div class="foot-links"><a href="#projects">All projects</a><a href="#reserve-replay">Next: Reserve Risk Replay</a></div>
+  </div></div>
+</section>
+<section hidden id="reserve-replay" data-title="Reserve Risk Replay">
+  <div class="head"><div class="wrap"><div><h1 tabindex="-1">Would last year’s estimate have held up?</h1><p class="lead">Reserve Risk Replay tests insurance reserve estimates using only the information that was available on the day they were made.</p><div class="btns"><a class="btn" href="https://github.com/magbulbasha990894-code/reserve-risk-replay">Code on GitHub</a></div></div><img src="pieces/reserve-replay.webp" width="520" height="400" loading="lazy" alt=""></div></div>
+  <div class="band"><div class="wrap">
+    <h2>Using earlier years’ claims cut the error from 30% to 3%</h2>
+    <figure class="chart">
+      <div class="row"><b>Paid so far, used as the estimate</b><div class="bar"><i class="dim" style="width:98.8%"></i></div><span>29.6% average error</span></div>
+      <div class="row"><b>Estimate from earlier years</b><div class="bar"><i style="width:10%"></i></div><span><span class="ok">3.0% average error</span></span></div>
+      <figcaption>Weighted absolute error across 54 scored cases at the 2022 close. Bars run from 0 to 30%. The claims ledger is fictional.</figcaption>
+    </figure>
+    <div class="cols">
+      <div><h2>What the headline leaves out</h2><ul class="plain"><li>24 more cases could not be scored, and the report lists why.</li><li>The better method still underestimates by about $38,764 in total across the scored cases.</li><li>Some cases repeat the same claim year, so they aren’t independent.</li></ul></div>
+      <div><h2>How it avoids hindsight</h2><ul class="plain"><li>Each claim payment keeps the date it was published, as well as the year it belongs to.</li><li>At each cutoff, only the latest version published by then is used.</li></ul></div>
+    </div>
+    <div class="foot-links"><a href="#projects">All projects</a><a href="#signal-lab">Next: Public Services Signal Lab</a></div>
+  </div></div>
+</section>
+
+</main>
+<script type="module" src="/main.ts"></script>
+</body>
+</html>
